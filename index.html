@@ -5,97 +5,170 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dev Café</title>
     <link rel="icon" href="/icons/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
 
     
 </head>
 <body>
-<header></header>
-    <h1><strong>Dev Café</strong></h1>
-    <p>Uma pausa para quem ama café e tecnologia.</p>
-    <img src="/assets/imagens/cafeteria.png" alt="Imagem de café" width="600">
+    <header>
+        <h1><strong>Dev Café</strong></h1>
+        <p>Uma pausa para quem ama café e tecnologia.</p>
+        <img src="/assets/imagens/cafeteria.png" alt="Imagem de café" width="600">
 
-    <nav>
-        <a href="#inicio">Início</a>
-        <a href="#cardapio">Cardápio</a>
-        <a href="#contato">Contato</a>
-    </nav>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#contato">Contato</a>
+        </nav>
 </header>
 
-<hr>
-    
-<main>
-    <section id="cardapio">
-        <h2> Nosso cardápio</h2>
-        <p>Confira nossas opções deliciosas!</p>
-    </section>
-
-    <section id="sobre">
-        <h2>Sobre nós</h2>
-        <p>Conheça nossa história.</p>
-    </section>
-</main>
-
-<article>
-    <h3>Cappuccino</h3>
-    <p>Café com leite e espuma chemosa. 
-</p>
-    <p>R$12,00</p>
-</article>
-
 <aside>
-    <h2>Promoção do dia</h2>
-    <p>Confira nossas ofertas especiais.
+    <h2>Promoção do dia - Tudo pela metade do dobro!</h2>
+    <p>Promoção válida de segunda a sexta-feira, das 8h às 18h. Aproveite!</p>
 </p>
 </aside>
 
-<footer>
-    <p>Dev Café - Projeto educacional.
-</p>
-</footer>
-
 </body>
+    <h2>Cardápio</h2>
 
-    <h3> Bebidas</h3>
-        <img src="/assets/imagens/bebidas.png" alt="Imagem de bebidas" width="300" height="200">
-    <ul>
-        <li>Expresso - R$6,00</li>
-        <li>Capuchino - R$12,00 </li>
-        <li>Chocolate quente - R$14,00</li>
-        <li>Suco - R$5,00</li>
-        <li>Chá - R$4,00</li>
-        <li>Água - R$3,00</li>
-    </ul>
-        
-    <h3>Salgados</h3>
-        <img src="/assets/imagens/salgados.png" alt="Imagem de salgados" width="300" height="200">
-    <ul>
-        <li>Pão de queijo - R$5,00</li>
-        <li>Croissant - R$10,00</li>
-        <li>Coxinha - R$6,00</li>
-        <li>Empada - R$8,00</li>
-        <li>Pastel - R$7,00</li>
-        <li>Quiche - R$9,00</li>
-    </ul>
+    <section id="cardapio bebida">
+        <h3>Bebidas</h3>
+        <article class="bebida">
+            <header>
+                <img src="/assets/imagens/bebidas.png" alt="Bebidas" width="300">
+                <h3>Expresso</h3>
+            </header>
+            <p>O expresso é uma bebida de café concentrada, feita a partir da pressão da água quente passando pelo café moído.</p>
+            <p>Preço: R$6,00</p>
+        </article>
 
-    <h3>Doces</h3>
-        <img src="/assets/imagens/doces.png" alt="Imagem de doces" width="300" height="200">
-    <ul>
-        <li>Bolo de chocolate - R$9,00</li>
-        <li>Cookie - R$3,00</li>
-        <li>Pudim - R$10,00</li>
-        <li>Brigadeiro - R$2,00</li>
-        <li>Cheesecake - R$12,00</li>
-        <li>Brownie - R$7,00</li>
-        <li>Donuts - R$8,00</li>
-    </ul>
+        <article class="bebida">
+            <header>
+                <img src="/assets/imagens/bebidas.png" alt="Bebidas" width="300">
+                <h3>Capuchino</h3>
+            </header>
+            <p>O capuchino é uma bebida de café com leite vaporizado e espuma de leite.</p>
+            <p>Preço: R$12,00</p>
+        </article>
+
+        <article class="bebida">
+            <header>
+                <img src="/assets/imagens/bebidas.png" alt="Bebidas" width="300">
+                <h3>Chocolate quente</h3>
+            </header>
+            <p>O chocolate quente é uma bebida deliciosa feita com chocolate derretido e leite aquecido.</p>
+            <p>Preço: R$14,00</p>
+        </article>
+
+        <article class="bebida">
+            <header>
+                <img src="/assets/imagens/bebidas.png" alt="Bebidas" width="300">
+                <h3>Chá gelado</h3>
+            </header>
+            <p>O chá gelado é uma bebida refrescante feita com folhas secas de plantas e gelo.</p>
+            <p>Preço: R$4,00</p>
+        </article>
+    </section>
+
+        <section id="cardapio salgado">
+        <h3>Salgados</h3>
+        <article class="salgado">
+            <header>
+                <img src="/assets/imagens/salgados.png" alt="Salgados" width="300">
+                <h3>Pão de queijo</h3>
+            </header>
+            <p>O pão de queijo é um delicioso alimento feito com queijo e farinha de trigo.</p>
+            <p>Preço: R$5,00</p>
+        </article>
+
+        <article class="salgado">
+            <header>
+                <img src="/assets/imagens/salgados.png" alt="Salgados" width="300">
+                <h3>Croissant</h3>
+            </header>
+            <p>O croissant é um delicioso alimento feito com massa folhada e manteiga.</p>
+            <p>Preço: R$10,00</p>
+        </article>
+
+        <article class="salgado">
+            <header>
+                <img src="/assets/imagens/salgados.png" alt="Salgados" width="300">
+                <h3>Coxinha</h3>
+            </header>
+            <p>A coxinha é um delicioso alimento feito com frango desfiado e massa folhada.</p>
+            <p>Preço: R$6,00</p>
+        </article>
+
+        <article class="salgado">
+            <header>
+                <img src="/assets/imagens/salgados.png" alt="Salgados" width="300">
+                <h3>Empada</h3>
+            </header>
+            <p>A empada é um delicioso alimento feito com massa folhada e recheio de carne ou frango.</p>
+            <p>Preço: R$8,00</p>
+        </article>
+    </section>
+
+    <section id="cardapio doce">
+        <h3>Doces</h3>
+        <article class="doce">
+            <header>
+                <img src="/assets/imagens/doces.png" alt="Doces" width="300">
+                <h3>Bolo de chocolate</h3>
+            </header>
+            <p>O bolo de chocolate é um delicioso alimento feito com chocolate e farinha de trigo.</p>
+            <p>Preço: R$9,00</p>
+        </article>
+
+        <article class="doce">
+            <header>
+                <img src="/assets/imagens/doces.png" alt="Doces" width="300">
+                <h3>Cookie</h3>
+            </header>
+            <p>O cookie é um delicioso alimento feito com farinha de trigo e manteiga.</p>
+            <p>Preço: R$3,00</p>
+        </article>
+
+        <article class="doce">
+            <header>
+                <img src="/assets/imagens/doces.png" alt="Doces" width="300">
+                <h3>Brigadeiro</h3>
+            </header>
+            <p>O brigadeiro é um delicioso alimento feito com leite condensado e chocolate.</p>
+            <p>Preço: R$6,00</p>
+        </article>
+
+        <article class="doce">
+            <header>
+                <img src="/assets/imagens/doces.png" alt="Doces" width="300">
+                <h3>Pão de queijo</h3>
+            </header>
+            <p>O pão de queijo é um delicioso alimento feito com queijo e farinha de trigo.</p>
+            <p>Preço: R$5,00</p>
+        </article>
+    </section>
+
 
     <hr>
 
+<footer>
+    <main>
+    <section id="contato"></section>
     <h2>Sobre nós</h2>
     <p>Somos uma caferetia apaixonada por tecnologia.</p>
 
     <h2>Horário de funcionamento</h2>
     <p>Segunda a sábado: 8h às 18h</p>
+
+</section>
+
+    </main>
+
+    <p>© 2024 Dev Café. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
 
 </body>
 </html>

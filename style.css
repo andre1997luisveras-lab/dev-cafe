@@ -1,0 +1,39 @@
+.doce,
+.salgado,
+.bebida {
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  max-width: 340px;
+  font-family: Arial, sans-serif;
+}
+
+/* Estilo específico para DOCE */
+.doce {
+  background-color: #fff0f5;
+  border: 2px solid #e75480;
+}
+
+.doce h3 {
+  color: #b02e58;
+}
+
+/* Estilo específico para SALGADO */
+.salgado {
+  background-color: #fff8e7;
+  border: 2px solid #d9822b;
+}
+
+.salgado h3 {
+  color: #9c5714;
+}
+
+/* Estilo específico para BEBIDA */
+.bebida {
+  background-color: #eef6ff;
+  border: 2px solid #2b7de9;
+}
+
+.bebida h3 {
+  color: #1b54a3;
+}
