@@ -11,14 +11,16 @@
 </head>
 <body>
     <header>
-        <h1><strong>Dev Café</strong></h1>
-        <p>Uma pausa para quem ama café e tecnologia.</p>
+        <div class="topo">
+        <h1>Dev Café</h1>
+        <h2>Uma pausa para quem ama café e tecnologia.</h2>
+        </div>
         <img src="/assets/imagens/cafeteria.png" alt="Imagem de café" width="600">
 
-        <nav>
-            <a href="#inicio">Início</a>
-            <a href="#cardapio">Cardápio</a>
-            <a href="#contato">Contato</a>
+        <nav class="nav-botoes" aria-label="Navegação principal">
+            <a href="#inicio" class="btn btn-inicio">Início</a>
+            <a href="#cardapio" class="btn btn-cardapio">Cardápio</a>
+            <a href="#contato" class="btn btn-contato">Contato</a>
         </nav>
 </header>
 
@@ -29,13 +31,14 @@
 </aside>
 
 </body>
-    <h2>Cardápio</h2>
-
-    <section id="cardapio bebida">
+    
+    <section id="cardapio">
+        <h2>Cardápio</h2>
         <h3>Bebidas</h3>
+        <div class="vitrine">
         <article class="bebida">
             <header>
-                <img src="/assets/imagens/bebidas.png" alt="Bebidas" width="300">
+                <img src="/assets/imagens/expresso.png" alt="Expresso" width="300">
                 <h3>Expresso</h3>
             </header>
             <p>O expresso é uma bebida de café concentrada, feita a partir da pressão da água quente passando pelo café moído.</p>
@@ -44,16 +47,16 @@
 
         <article class="bebida">
             <header>
-                <img src="/assets/imagens/bebidas.png" alt="Bebidas" width="300">
-                <h3>Capuchino</h3>
+                <img src="/assets/imagens/cappuccino.png" alt="Cappuccino" width="300">
+                <h3>Cappuccino</h3>
             </header>
-            <p>O capuchino é uma bebida de café com leite vaporizado e espuma de leite.</p>
+            <p>O cappuccino é uma bebida de café com leite vaporizado e espuma de leite.</p>
             <p>Preço: R$12,00</p>
         </article>
 
         <article class="bebida">
             <header>
-                <img src="/assets/imagens/bebidas.png" alt="Bebidas" width="300">
+                <img src="/assets/imagens/chocolate_quente.png" alt="Chocolate quente" width="300">
                 <h3>Chocolate quente</h3>
             </header>
             <p>O chocolate quente é uma bebida deliciosa feita com chocolate derretido e leite aquecido.</p>
@@ -62,19 +65,19 @@
 
         <article class="bebida">
             <header>
-                <img src="/assets/imagens/bebidas.png" alt="Bebidas" width="300">
+                <img src="/assets/imagens/cha_gelado.png" alt="Chá gelado" width="300">
                 <h3>Chá gelado</h3>
             </header>
             <p>O chá gelado é uma bebida refrescante feita com folhas secas de plantas e gelo.</p>
             <p>Preço: R$4,00</p>
         </article>
-    </section>
+        </div>
 
-        <section id="cardapio salgado">
         <h3>Salgados</h3>
+        <div class="vitrine">
         <article class="salgado">
             <header>
-                <img src="/assets/imagens/salgados.png" alt="Salgados" width="300">
+                <img src="/assets/imagens/paodequeijo.png" alt="Pão de queijo" width="300">
                 <h3>Pão de queijo</h3>
             </header>
             <p>O pão de queijo é um delicioso alimento feito com queijo e farinha de trigo.</p>
@@ -83,7 +86,7 @@
 
         <article class="salgado">
             <header>
-                <img src="/assets/imagens/salgados.png" alt="Salgados" width="300">
+                <img src="/assets/imagens/croissant.png" alt="Croissant" width="300">
                 <h3>Croissant</h3>
             </header>
             <p>O croissant é um delicioso alimento feito com massa folhada e manteiga.</p>
@@ -92,7 +95,7 @@
 
         <article class="salgado">
             <header>
-                <img src="/assets/imagens/salgados.png" alt="Salgados" width="300">
+                <img src="/assets/imagens/coxinha.png" alt="Coxinha" width="300">
                 <h3>Coxinha</h3>
             </header>
             <p>A coxinha é um delicioso alimento feito com frango desfiado e massa folhada.</p>
@@ -101,19 +104,19 @@
 
         <article class="salgado">
             <header>
-                <img src="/assets/imagens/salgados.png" alt="Salgados" width="300">
+                <img src="/assets/imagens/empada.png" alt="Empada" width="300">
                 <h3>Empada</h3>
             </header>
             <p>A empada é um delicioso alimento feito com massa folhada e recheio de carne ou frango.</p>
             <p>Preço: R$8,00</p>
         </article>
-    </section>
+        </div>
 
-    <section id="cardapio doce">
         <h3>Doces</h3>
+        <div class="vitrine">
         <article class="doce">
             <header>
-                <img src="/assets/imagens/doces.png" alt="Doces" width="300">
+                <img src="/assets/imagens/bolodechocolate.png" alt="Bolo de chocolate" width="300">
                 <h3>Bolo de chocolate</h3>
             </header>
             <p>O bolo de chocolate é um delicioso alimento feito com chocolate e farinha de trigo.</p>
@@ -122,7 +125,7 @@
 
         <article class="doce">
             <header>
-                <img src="/assets/imagens/doces.png" alt="Doces" width="300">
+                <img src="/assets/imagens/cookie.png" alt="Cookie" width="300">
                 <h3>Cookie</h3>
             </header>
             <p>O cookie é um delicioso alimento feito com farinha de trigo e manteiga.</p>
@@ -131,7 +134,7 @@
 
         <article class="doce">
             <header>
-                <img src="/assets/imagens/doces.png" alt="Doces" width="300">
+                <img src="/assets/imagens/brigadeiro.png" alt="Brigadeiro" width="300">
                 <h3>Brigadeiro</h3>
             </header>
             <p>O brigadeiro é um delicioso alimento feito com leite condensado e chocolate.</p>
@@ -140,28 +143,29 @@
 
         <article class="doce">
             <header>
-                <img src="/assets/imagens/doces.png" alt="Doces" width="300">
-                <h3>Pão de queijo</h3>
+                <img src="/assets/imagens/quindim.png" alt="Quindim" width="300">
+                <h3>Quindim</h3>
             </header>
-            <p>O pão de queijo é um delicioso alimento feito com queijo e farinha de trigo.</p>
-            <p>Preço: R$5,00</p>
+            <p>O quindim é um delicioso alimento feito com leite condensado e ovos.</p>
+            <p>Preço: R$7,00</p>
         </article>
+        </div>
     </section>
-
 
     <hr>
 
 <footer>
     <main>
+    <div class="rodape">
     <section id="contato"></section>
-    <h2>Sobre nós</h2>
-    <p>Somos uma caferetia apaixonada por tecnologia.</p>
+        <h2>Sobre nós</h2>
+        <p>Somos uma caferetia apaixonada por tecnologia.</p>
 
-    <h2>Horário de funcionamento</h2>
-    <p>Segunda a sábado: 8h às 18h</p>
+        <h2>Horário de funcionamento</h2>
+        <p>Segunda a sábado: 8h às 18h</p>
 
-</section>
-
+    </section>
+    </div>
     </main>
 
     <p>© 2024 Dev Café. Todos os direitos reservados.</p>
