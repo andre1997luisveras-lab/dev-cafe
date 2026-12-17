@@ -1,90 +1,220 @@
-.vitrine {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
-  max-width: 780px;
-}
+/* Cores */
 
 :root {
   --bege: #f5efe6;
   --caramelo: #b86b35;
-  --bege-card: #fffaf2;
   --verde-escuro: #184a2c;
   --rosa: #d96b8b;
   --rosa-hover: #bd5272;
   --texto: #1f2923;
 }
+/* Fontes */
 
+.just-me-again-down-here-regular {
+  font-family: "Just Me Again Down Here", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.fredericka-the-great-regular {
+  font-family: "Fredericka the Great", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* organização textos */
+
+.h1,h2,h3,h4,h5,h6 {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.p{
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.produto {
+  box-shadow: 0 4px 12px rgba(39, 39, 39, 0.25);
+}
+
+
+/* Fundo, fonte e cor do texto */
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background-color: var(--bege);
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url("/assets/imagens/praia.png");
+  background-size:contain;
   color: var(--texto);
 }
 
-/* Container dos botões de navegação */
+/* Centraliza o site */
+.pagina {
+  max-width: 1100px;
+  margin: 0 auto;
+  background-color: #ffffff;
+}
+
+/* Todas as imagens */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Faixa do topo */
+.topo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 32px;
+  background-color: var(--rosa);
+  color: var(--bege);
+}
+
+/* Caixa do nome, à direita */
+.marca {
+  margin-left: auto;
+  text-align: right;
+}
+
+/* Nome do café */
+.marca h1 {
+  margin: 0;
+  font-size: 44px;
+}
+
+/* Frase abaixo do nome */
+.marca p {
+  margin: 4px 0 0;
+  font-weight: bold;
+}
+
+/* Coloca os botões de navegação lado a lado */
 .nav-botoes {
   display: flex;
-  gap: 12px;
   flex-wrap: wrap;
-  margin: 16px 0;
+  gap: 12px;
 }
 
-/* Estilo base dos botões */
+/* Formato de todos os botões */
 .btn {
-  display: inline-block;
   padding: 10px 18px;
+  border: 2px solid var(--bege);
   border-radius: 999px;
-  text-decoration: none;
+  color: #ffffff;
   font-weight: bold;
-  transition: transform 0.15s ease, background-color 0.2s ease, opacity 0.2s ease;
+  text-decoration: none;
+  transition: 0.2s;
+  box-shadow: 0 4px 12px rgba(39, 39, 39, 0.25);
 }
 
+/* Botão sobe ao passar o mouse */
 .btn:hover {
   transform: translateY(-2px);
 }
 
-/* Cada botão ligado a uma das cores da paleta */
+/* Botão Início */
 .btn-inicio {
   background-color: var(--verde-escuro);
-  color: var(--bege);
 }
 
+/* Botão Cardápio */
 .btn-cardapio {
   background-color: var(--rosa);
-  color: #ffffff;
 }
 
 .btn-cardapio:hover {
   background-color: var(--rosa-hover);
 }
 
+/* Botão Contato */
 .btn-contato {
   background-color: var(--caramelo);
+}
+
+/* PROMOÇÕES */
+
+/* Grade com 3 quadrados */
+.destaques {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+}
+
+/* Cada quadrado */
+.destaque {
+  position: relative;
+  aspect-ratio: 1;
+  background-color: var(--verde-escuro);
   color: #ffffff;
+  box-shadow: 0 4px 12px rgba(39, 39, 39, 0.25);
 }
 
+/* Foto do quadrado */
+.destaque img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(39, 39, 39, 0.25);
+}
+
+/* Legenda sobre a foto */
+.destaque p {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: 0;
+  padding: 12px;
+  background-color: rgba(0, 0, 0, 0.65);
+  font-weight: bold;
+}
+
+/* Espaço em volta do cardápio */
+.cardapio {
+  padding: 0 32px 32px;
+}
+
+/* Grade dos produtos */
+.vitrine {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+/* Formato dos cartões */
 .doce,
 .salgado,
 .bebida {
-  border-radius: 10px;
-  padding: 16px;
-  margin-bottom: 16px;
-  max-width: 340px;
-  font-family: Arial, sans-serif;
-}
-
-.doce,
-.salgado,
-.bebida {
-  border-radius: 10px;
-  padding: 12px;       
-  max-width: 240px;    
-  flex: 1 1 220px;    
-  font-family: Arial, sans-serif;
   box-sizing: border-box;
+  flex: 1 1 220px;
+  max-width: 240px;
+  margin-bottom: 16px;
+  padding: 12px;
+  border: 0px solid;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(39, 39, 39, 0.25);
 }
 
+/* Foto dos cartões */
 .doce img,
 .salgado img,
 .bebida img {
@@ -94,79 +224,110 @@ body {
   border-radius: 6px;
 }
 
+/* Nome do produto */
 .doce h3,
 .salgado h3,
 .bebida h3 {
   margin: 10px 0 6px;
-  font-size: 16px;
+  font-size: 20px;
 }
 
+/* Descrição e preço */
 .doce p,
 .salgado p,
 .bebida p {
-  font-size: 13px;
   margin: 4px 0;
+  font-size: 16px;
 }
 
-/* Estilo específico para DOCE */
+/* Cor do cartão DOCE */
 .doce {
-  background-color: #ffe1eb;
-  border: 2px solid var(--rosa);
+  background-color: #ffcddd;
+
 }
 
 .doce h3 {
   color: var(--rosa);
 }
 
-/* Estilo específico para SALGADO */
-.salgado {
-  background-color: #fff6e0;
-  border: 2px solid var(--caramelo);
+/* Cor do cartão SALGADO e da propaganda */
+.salgado,
+.propaganda {
+  background-color: #ffd8b3;
 }
 
 .salgado h3 {
   color: var(--caramelo);
 }
 
-/* Estilo específico para BEBIDA */
+/* Cor do cartão BEBIDA */
 .bebida {
-  background-color: #e9ffe3;
-  border: 2px solid var(--verde-escuro);
+  background-color: #c1ffb0;
 }
 
 .bebida h3 {
   color: var(--verde-escuro);
 }
 
-.topo {
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--rosa);
-  color: var(--bege);
-  font-size: 48px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 14px 32px;
-}
+/* RODAPÉ */
 
-.topo h2 {
-  margin: 0;
-  font-size: 16px;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #f4f6f8;
-}
-
+/* 3 colunas unidas */
 .rodape {
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--caramelo);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background-color: var(--caramelo);
   color: var(--bege);
-  font-size: 16px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 14px 32px;
+}
+
+/* Cada coluna */
+.rodape div {
+  padding: 24px 32px;
+}
+
+/* Linha entre as colunas */
+.rodape div + div {
+  border-left: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+/* Faixa com os dados de quem fez o site */
+.creditos {
+  padding: 12px;
+  background-color: var(--verde-escuro);
+  color: var(--bege);
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Texto da promoção centralizado */
+.promocao {
+  padding: 0 32px;
+  text-align: center;
+}
+
+/* Alinha os títulos com os cartões */
+.cardapio > h2,
+.cardapio > h3 {
+  max-width: 780px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =========================
+   8. CELULAR
+   ========================= */
+
+@media (max-width: 700px) {
+  .destaques,
+  .rodape {
+    grid-template-columns: 1fr;
+  }
+
+  .vitrine {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rodape div + div {
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+  }
 }
