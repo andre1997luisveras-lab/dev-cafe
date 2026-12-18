@@ -58,7 +58,7 @@ body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
   background-image: url("/assets/imagens/praia.png");
-  background-size:contain;
+  background-size:cover;
   color: var(--texto);
 }
 
@@ -66,7 +66,8 @@ body {
 .pagina {
   max-width: 1100px;
   margin: 0 auto;
-  background-color: #ffffff;
+  background-color: #fff0d18e;
+  
 }
 
 /* Todas as imagens */
@@ -194,9 +195,9 @@ img {
 /* Grade dos produtos */
 .vitrine {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 16px;
-  max-width: 780px;
+  max-width: 1000px;
   margin: 0 auto;
 }
 
@@ -300,16 +301,21 @@ img {
 
 /* Texto da promoção centralizado */
 .promocao {
-  padding: 0 32px;
+  background-color: var(--bege);
+  padding: 32px 32px;
   text-align: center;
 }
 
 /* Alinha os títulos com os cartões */
 .cardapio > h2,
 .cardapio > h3 {
-  max-width: 780px;
+  max-width: 1000px;
   margin-left: auto;
   margin-right: auto;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 /* =========================
